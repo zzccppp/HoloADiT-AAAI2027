@@ -1,0 +1,36 @@
+paths:
+  data_dir: data
+  output_dir: outputs
+
+dataset:
+  anchor_count: 16
+
+model:
+  hidden_channels: 128
+  num_layers: 2
+  num_heads: 2
+  K_order: 2
+  beta: 1.0
+  init_gamma: 1.0
+  init_eta: 1.0
+  dropout: 0.5
+  use_bn: false
+  use_residual: true
+  indicator_mode: concat
+  add_self_loops: true
+
+train:
+  device: cuda
+  epochs: 200
+  eval_frequency: 10
+  seed: 0
+  lr: 0.0001
+  weight_decay: 0.0
+  minimum_lr: 0.00003
+  save_checkpoint: false
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: ${paths.output_dir}/twitch/seed_${train.seed}/${now:%Y-%m-%d_%H-%M-%S}

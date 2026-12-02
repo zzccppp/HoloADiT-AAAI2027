@@ -1,0 +1,42 @@
+paths:
+  data_dir: data
+  output_dir: outputs
+
+dataset:
+  task: node_reg
+  anchor_count: 16
+  edge_interaction: multi_channel
+
+model:
+  hidden_channels: 128
+  num_layers: 4
+  num_heads: 2
+  K_order: 1
+  beta: 1.0
+  init_gamma: 1.0
+  init_eta: 1.0
+  dropout: 0.0
+  use_bn: false
+  use_residual: true
+  indicator_mode: additive
+  add_self_loops: false
+
+evaluation:
+  chunk_size: 4096
+
+train:
+  device: cuda
+  epochs: 1500
+  eval_frequency: 10
+  batch_size: 0
+  seed: 0
+  lr: 0.001
+  weight_decay: 0.0001
+  minimum_lr: 0.0001
+  save_checkpoint: false
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: ${paths.output_dir}/dppin_node/seed_${train.seed}/${now:%Y-%m-%d_%H-%M-%S}

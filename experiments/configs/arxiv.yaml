@@ -1,0 +1,39 @@
+paths:
+  data_dir: data
+  output_dir: outputs
+
+dataset:
+  anchor_count: 6
+
+model:
+  hidden_channels: 128
+  num_layers: 1
+  num_heads: 2
+  K_order: 1
+  beta: 0.8
+  init_gamma: 10.0
+  init_eta: 5.0
+  dropout: 0.5
+  use_bn: true
+  use_residual: true
+  indicator_mode: additive
+  add_self_loops: true
+
+evaluation:
+  aggregation: mean_logits
+
+train:
+  device: cuda
+  epochs: 500
+  eval_frequency: 10
+  seed: 0
+  lr: 0.003
+  weight_decay: 0.0
+  minimum_lr: 0.0001
+  save_checkpoint: false
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: ${paths.output_dir}/arxiv/seed_${train.seed}/${now:%Y-%m-%d_%H-%M-%S}

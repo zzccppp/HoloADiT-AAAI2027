@@ -1,0 +1,41 @@
+paths:
+  output_dir: outputs
+
+dataset:
+  target: triangle
+  graph_family: er
+  num_nodes: 150
+  edge_probability: 0.06
+  feature_dim: 4
+  train_graphs: 24
+  validation_graphs: 6
+  test_graphs: 10
+  anchor_count: 8
+  seed: 0
+
+model:
+  name: holoadit
+  hidden_channels: 32
+  num_layers: 2
+  num_heads: 1
+  propagation_order: 2
+  beta: 0.5
+  gamma: 1.0
+  eta: 1.0
+  dropout: 0.0
+
+train:
+  device: cuda
+  epochs: 300
+  eval_frequency: 10
+  seed: 0
+  lr: 0.005
+  weight_decay: 0.0001
+  minimum_lr: 0.0001
+  save_checkpoint: false
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: ${paths.output_dir}/synthetic/${dataset.target}/${dataset.graph_family}/${model.name}/seed_${train.seed}
