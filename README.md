@@ -7,6 +7,8 @@ Haozhuo Zheng, Cheng Wang, Haoyu Liu, Pengyu Chen, Wenyu Yuan, Yang Liu\*
 Harbin Institute of Technology  
 (\*Corresponding author: `liuyang@hit.edu.cn`)
 
+- **Technical Appendix (Proofs, Notation, Ablations, Full Grids & Benchmark Details):** [appendix.pdf](appendix.pdf)
+
 ---
 
 ## Overview
@@ -21,6 +23,7 @@ Diffusion-based Graph Transformers such as AdvDIFFormer combine row-stochastic l
 
 ```text
 holoadit/
+├── appendix.pdf                    # Technical Appendix (proofs, notation, ablations & protocol)
 ├── pyproject.toml                  # Package metadata and uv/PyTorch dependencies
 ├── uv.lock                         # Locked dependency environment
 ├── src/holoadit/
