@@ -1,8 +1,8 @@
-# HoloADiT: Breaking the Structure-Blindness of Graph Diffusion Transformers under Distribution Shift
+# HoloADiT: Breaking the Structure-Blindness of Graph Diffusion Transformers Under Distribution Shift
 
 Official PyTorch implementation for the **AAAI 2027** paper:
 
-**HoloADiT: Breaking the Structure-Blindness of Graph Diffusion Transformers under Distribution Shift**  
+**HoloADiT: Breaking the Structure-Blindness of Graph Diffusion Transformers Under Distribution Shift**  
 Haozhuo Zheng, Cheng Wang, Haoyu Liu, Pengyu Chen, Wenyu Yuan, Yang Liu\*  
 Harbin Institute of Technology  
 (\*Corresponding author: `liuyang@hit.edu.cn`)
@@ -129,7 +129,7 @@ If you find this code useful in your research, please cite our paper:
 
 ```bibtex
 @inproceedings{zheng2027holoadit,
-  title     = {{HoloADiT}: Breaking the Structure-Blindness of Graph Diffusion Transformers under Distribution Shift},
+  title     = {{HoloADiT}: Breaking the Structure-Blindness of Graph Diffusion Transformers Under Distribution Shift},
   author    = {Zheng, Haozhuo and Wang, Cheng and Liu, Haoyu and Chen, Pengyu and Yuan, Wenyu and Liu, Yang},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027}

@@ -1,7 +1,7 @@
 [project]
 name = "holoadit"
 version = "0.1.0"
-description = "Official implementation of HoloADiT: Breaking the Structure-Blindness of Graph Diffusion Transformers under Distribution Shift (AAAI 2027)"
+description = "Official implementation of HoloADiT: Breaking the Structure-Blindness of Graph Diffusion Transformers Under Distribution Shift (AAAI 2027)"
 requires-python = ">=3.10,<3.13"
 dependencies = [
   "hydra-core>=1.3.2",
